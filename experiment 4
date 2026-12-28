@@ -24,8 +24,6 @@
       "cell_type": "code",
       "source": [
         "\n",
-        "\n",
-        "\n",
         "# Artificial Neural Network using Backpropagation\n",
         "\n",
         "import numpy as np\n",
@@ -83,14 +81,14 @@
         "print(np.round(output, 3))\n"
       ],
       "metadata": {
+        "id": "3KhYwughGHMN",
+        "outputId": "07de125d-887a-492f-81e5-71606fe7b44d",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        },
-        "id": "YT3D6OUxANcE",
-        "outputId": "c692b817-9cc5-4b0e-b518-2aa742db9387"
+        }
       },
-      "id": "YT3D6OUxANcE",
-      "execution_count": 12,
+      "id": "3KhYwughGHMN",
+      "execution_count": 16,
       "outputs": [
         {
           "output_type": "stream",
@@ -104,16 +102,6 @@
           ]
         }
       ]
-    },
-    {
-      "cell_type": "code",
-      "source": [],
-      "metadata": {
-        "id": "8MKwuHbgDZJd"
-      },
-      "id": "8MKwuHbgDZJd",
-      "execution_count": null,
-      "outputs": []
     },
     {
       "cell_type": "markdown",
